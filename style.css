@@ -1,0 +1,787 @@
+/* ===== RESET CSS ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f9f9f9;
+    color: #333;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background: #2c3e50;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    position: fixed;         /* Fixe le header en haut */
+    top: 0;                   /* Positionne à 0px du haut */
+    left: 0;
+    width: 100%;              /* Prend toute la largeur */
+  
+    z-index: 1000;            /* Reste au-dessus des autres éléments */
+  
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    background: linear-gradient(to right, #e96a93, #ffffff); /* Dégradé du rose au blanc */
+    -webkit-background-clip: text; /* Applique le dégradé uniquement sur le texte (Chrome, Safari) */
+    -webkit-text-fill-color: transparent; /* Rend le texte transparent pour laisser voir le dégradé */
+}
+
+.nav a {
+    color: white;
+    margin: 0 10px;
+    font-size: 25px;
+}
+
+/* Section Hero */
+.hero {
+    background-color: #2e3b46; /* Couleur de fond bleu-gris */
+    display: flex;
+    justify-content: space-around;
+    padding: 140px 10%;
+    flex-wrap: wrap; /* S'adapte sur mobile */
+}
+
+/* Texte */
+.hero-text {
+    max-width: 500px;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 70px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.hero-text .pink {
+    color: #f06292; /* Rose clair */
+}
+
+.hero-text .lastname {
+    background: linear-gradient(to right, #f06292, #f8bbd0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-text h3 {
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+/* Bouton */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: linear-gradient(to right, #f06292, #f8bbd0);
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.btn i {
+    margin-right: 8px;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* Image ronde */
+.hero-img img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #f8bbd0; /* Bordure rose clair */
+}
+
+/* ===== ABOUT ===== */
+.about-title {
+   font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #2e3b46 45%, #e96a93 45%, #f8bbd0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 50px;
+}
+
+.about-container img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover; /* Assure que l'image ne soit pas déformée */
+    border-radius: 50%; /* Rend l'image parfaitement ronde */
+    border: 5px solid #f9f9f9; /* Bordure blanche (couleur du fond) */
+    outline: 2px solid #f06292; /* Bordure extérieure rose */
+    outline-offset: 5px; /* Écart entre les deux bordures */
+}
+
+.about-text {
+    text-align: left;
+    max-width: 600px;
+}
+.about-text p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+    color: #555;
+    font-size: 0.99rem;
+}
+
+.about-text h3 {
+    font-size: 1.5rem;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.contact-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.info-label {
+    font-weight: bold;
+    color: #e96a93;
+}
+
+.info-value {
+    color: #555;
+}  
+.about {
+    padding: 80px 20px;
+    text-align: center;
+}
+/* Style pour le conteneur des liens */
+.about-links {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    justify-content: flex-start; /* Aligne les boutons à gauche */
+}
+
+/* Style spécifique pour le bouton LinkedIn */
+.btn-linkedin {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #0e76a8; /* Couleur de LinkedIn */
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s ease;
+    border: none;
+}
+
+.btn-linkedin i {
+    margin-right: 8px; /* Espace entre l'icône et le texte */
+}
+
+.btn-linkedin:hover {
+    opacity: 0.85;
+}
+.about-container {
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Modifié pour centrer les éléments verticalement */
+    gap: 150px; /* Augmente l'espace entre l'image et le texte */
+    margin-top: 50px; /* Espace après le titre "About Me" */
+    max-width: 1000px; /* Limite la largeur du conteneur */
+    margin: 50px auto 0; /* Centre le conteneur et ajoute un espace en haut */
+}
+.about-container img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #f9f9f9; /* Bordure blanche, couleur du fond */
+    outline: 2px solid #f06292; /* Bordure extérieure rose */
+    outline-offset: 5px; /* Écart entre les deux bordures */
+}
+
+/* ===== EDUCATION ===== */
+.education {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.education-title {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #2e3b46 45%, #e96a93 45%, #f8bbd0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 50px;
+}
+
+.edu-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px; /* Augmente l'espace entre les cartes */
+    max-width: 1500px; /* Augmente la largeur du conteneur */
+    margin: 0 auto;
+}
+
+.edu-card {
+    background: white;
+    padding: 30px; /* Augmente la marge intérieure */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    border: 1px solid #e0e0e0;
+}
+
+.edu-icon-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #f8bbd0; /* Rose clair pour le fond */
+    color: #e96a93; /* Rose foncé pour l'icône */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+}
+
+.edu-content {
+    text-align: left;
+    flex: 1;
+}
+
+.edu-content h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.edu-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.edu-school {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.edu-date {
+    color: #e96a93;
+    font-weight: 800;
+}
+
+/* ===== EXPERIENCE ===== */
+.experience {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.experience-title {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: 0.1rem;
+    color: #2e3b46;
+    text-transform: uppercase;
+}
+
+.experience-title .experience-span {
+    background: linear-gradient(90deg, #e96a93, #f8bbd0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.experience-cards {
+    position: relative;
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+.experience-cards::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    height: 100%;
+    width: 2px;
+    background: #e0e0e0; /* Lighter grey line */
+    z-index: -1;
+}
+
+.exp-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    margin-bottom: 40px;
+    text-align: left;
+    display: flex;
+    position: relative;
+    border: 1px solid #e0e0e0;
+}
+
+.exp-dot {
+    position: absolute;
+    top: 25px;
+    left: 14px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #e96a93;
+    z-index: 1;
+}
+
+.exp-content {
+    margin-left: 40px;
+    flex: 1;
+}
+
+.exp-content h3 {
+    font-size: 1.2rem;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.exp-content p {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.exp-content ul {
+    list-style-type: disc;
+    margin-left: 20px;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.exp-content ul li {
+    margin-bottom: 5px;
+}
+
+.exp-date {
+    background: #f8bbd0;
+    color: #e96a93;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+    align-self: flex-start;
+}
+
+/* ===== SKILLS ===== */
+.skills {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.skills-title {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: 0.1rem;
+    color: #2e3b46;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+}
+
+.skills-title .skills-span {
+    background: linear-gradient(90deg, #e96a93, #f8bbd0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.skill-card {
+    background: #2c3e50;
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.skill-icon-container {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #f06292;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin: 0 auto 20px;
+    box-shadow: 0 0 10px rgba(240, 98, 146, 0.5); /* Glowing effect */
+}
+
+.skill-card h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    font-size: 0.9rem;
+    color: #ccc;
+    line-height: 1.5;
+}
+
+/* ===== PROJECTS ===== */
+.projects {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.projects-title {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: 0.1rem;
+    color: #2e3b46;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+}
+
+.projects-title .projects-span {
+    background: linear-gradient(90deg, #e96a93, #f8bbd0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.projects-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.project-card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+    text-align: left;
+    border: 1px solid #e0e0e0;
+}
+
+.project-card h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    background: linear-gradient(90deg, #e96a93, #f8bbd0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.project-card p {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.6;
+}
+/* Styles pour les dates et mentions de projet */
+.project-date,
+.project-mention {
+    font-size: 0.9rem;
+    color: #888;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.project-mention {
+    font-style: italic;
+    color: #e96a93;
+}
+
+.project-card p {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+/* ===== CERTIFICATIONS ===== */
+.certifications {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.cert-title {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: 0.1rem;
+    color: #2e3b46;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+}
+
+.cert-title .cert-span {
+    background: linear-gradient(90deg, #e96a93, #f8bbd0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.cert-slider {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    overflow-x: auto;
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+}
+
+.cert-slider::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, and Opera */
+}
+
+.cert-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e0e0e0;
+    width: 280px;
+    flex-shrink: 0;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.cert-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0;
+}
+
+.cert-info {
+    padding: 15px;
+}
+
+.cert-info h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.cert-info p {
+    font-size: 0.9rem;
+    color: #999;
+}
+/* ===== CONTACT ===== */
+.contact {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.contact-title {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: 0.1rem;
+    color: #2e3b46;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+}
+
+.contact-title .contact-span {
+    background: linear-gradient(90deg, #e96a93, #f8bbd0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.contact-info-card,
+.map-card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e0e0e0;
+}
+
+.contact-info-card {
+    flex: 1;
+    min-width: 350px;
+    text-align: left;
+}
+
+.contact-info-card h3 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #e96a93;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 1rem;
+    color: #555;
+}
+
+.info-item i {
+    color: #e96a93;
+    font-size: 1.2rem;
+}
+
+.social-links h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.social-links a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+    margin-right: 10px;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.social-links .fa-github {
+    background: #333;
+}
+
+.social-links .fa-linkedin {
+    background: #0e76a8;
+}
+
+.social-links .fa-whatsapp {
+    background: #25d366;
+}
+
+.map-card {
+    flex: 1;
+    min-width: 350px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.map-card iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    min-height: 350px;
+}
+/* ===== FOOTER ===== */
+.footer {
+    background: #2c3e50;
+    color: white;
+    padding: 30px 50px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+    background: linear-gradient(to right, #e96a93, #f8bbd0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.footer-subtitle {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-top: 5px;
+}
+
+.footer-social {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    font-size: 1.5rem;
+    color: #e96a93;
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #f8bbd0;
+}
+
+.footer-divider {
+    border: none;
+    height: 1px;
+    background-color: #4a5d6f;
+    margin: 20px auto;
+    max-width: 1200px;
+}
+
+.footer-copyright {
+    font-size: 0.8rem;
+    color: #999;
+    text-align: center;
+}
